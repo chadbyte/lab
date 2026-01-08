@@ -1,0 +1,21 @@
+{
+  "name": "chadbyte-lab",
+  "owner": {
+    "name": "ChadByte",
+    "url": "https://chadbyte.com"
+  },
+  "metadata": {
+    "description": "ChadByte's Claude Code plugins"
+  },
+  "plugins": [
+    {
+      "name": "brain-cure",
+      "source": {
+        "source": "github",
+        "repo": "chadbyte/brain-cure"
+      },
+      "description": "Stop outsourcing your brain to AI. Prompt quality scoring.",
+      "version": "1.0.0"
+    }
+  ]
+}
