@@ -11,11 +11,11 @@ ChadByte's Claude Code plugins.
 
 | Plugin | Description |
 |--------|-------------|
-| [brain-cure](https://github.com/chadbyte/brain-cure) | Stop outsourcing your brain to AI. Prompt quality scoring. |
+| [claude-roast](https://github.com/chadbyte/claude-roast) | Stop outsourcing your brain to AI. Prompt quality scoring. |
 
 ## Install a plugin
 ```bash
-/plugin install brain-cure
+/plugin install claude-roast
 ```
 
 ## License
